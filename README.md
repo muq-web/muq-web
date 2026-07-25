@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Muqaddas Arshad</h1>
+<h1 align="center">Hi, I'm Muqaddas Arshad</h1>
 <h3 align="center">Computer Science Student | Web Developer | Data Analyst</h3>
 
 <p align="center">
@@ -7,7 +7,7 @@
 
 ---
 
-### 🚀 About Me
+### About Me
 
 - 🎓 Computer Science student with a passion for building things with code
 - 💻 Experience as a **Web Developer**, building interactive and responsive applications
@@ -17,7 +17,7 @@
 
 ---
 
-### 🛠️ Skills & Tech Stack
+### Skills & Tech Stack
 
 **Languages**
 
@@ -52,33 +52,33 @@
 
 ---
 
-### 📌 Featured Projects
+### Featured Projects
 
-#### 🎭 Deepfake Visual Generation and Detection System
+####  Deepfake Visual Generation and Detection System
 Developed an AI-based system for deepfake generation and real-time detection using deep learning techniques, aiming to improve digital media authenticity and cybersecurity through intelligent image analysis.
 
 `Python` `TensorFlow` `OpenCV` `Deep Learning`
 
-#### 💰 Personal Finance / Expense Tracker
+#### Personal Finance / Expense Tracker
 Built a Python-based expense tracking application using Pandas and CSV storage to record daily expenses, analyze spending patterns, and generate category-wise and monthly financial reports.
 
 `Python` `Pandas` `CSV`
 
-#### 🦠 COVID-19 Data Analysis
+#### COVID-19 Data Analysis
 Performed data cleaning, exploratory data analysis (EDA), and visualization on open COVID-19 datasets to identify infection, recovery, and trend patterns using Python data analysis libraries.
 
 `Python` `Pandas` `Matplotlib` `EDA`
 
-#### 🖼️ Image Blurring via Cholesky Decomposition
+#### Image Blurring via Cholesky Decomposition
 Implemented an image processing application that applies Cholesky matrix decomposition to perform controlled image blurring, demonstrating the use of mathematical techniques in digital image processing.
 
 `Python` `NumPy` `Linear Algebra`
 
-> 📝 **Note:** Jab aap in projects ka code GitHub par upload kar dein, to har project ke naam ko uske repo link se jorr dein — e.g. `#### 🎭 [Deepfake Visual Generation and Detection System](https://github.com/YOUR_USERNAME/repo-name)`
+>   [Deepfake Visual Generation and Detection System](https://github.com/YOUR_USERNAME/repo-name)`
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 ![Muqaddas's GitHub Stats](https://github-readme-stats.vercel.app/api?username=muq-web&show_icons=true&theme=radical&hide_border=true)
 
@@ -89,29 +89,8 @@ Implemented an image processing application that applies Cholesky matrix decompo
 
 ---
 
-### 📫 Connect With Me
+### Connect With Me
 
 <p align="left">
-<a href="mailto:muqaddasbutt1212@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="muqaddasbutt1212@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
-
-> 📝 **Note:** LinkedIn link aur email ko apni actual details se update kar dein.
-
----
-
-<p align="center">⭐️ Thanks for visiting my profile!</p>## Hi there 👋
-
-<!--
-**muq-web/muq-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
