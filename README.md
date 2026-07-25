@@ -92,5 +92,5 @@ Implemented an image processing application that applies Cholesky matrix decompo
 ### Connect With Me
 
 <p align="left">
-<a href="af20jla0249@student.ric.edu.pk"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="mailto:af20jla0249@student.ric.edu.pk"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
