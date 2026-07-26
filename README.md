@@ -80,11 +80,11 @@ Implemented an image processing application that applies Cholesky matrix decompo
 
 ### GitHub Stats
 
-![Muqaddas's GitHub Stats](https://github-readme-stats.vercel.app/api?username=muq-web&show_icons=true&theme=radical&hide_border=true)
+![Muqaddas's GitHub Stats](https://github-readme-stats.vercel.app/api?username=muqaddas-arshad&show_icons=true&theme=radical&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muq-web&layout=compact&theme=radical&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muqaddas-arshad&layout=compact&theme=radical&hide_border=true)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=muq-web&theme=radical&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=muqaddas-arshad&theme=radical&hide_border=true)
 
 
 ---
